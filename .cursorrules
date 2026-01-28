@@ -1,0 +1,12 @@
+# VIBECODING MANIFESTO (ANTIGRAVITY MODE)
+
+## 01. THE ROLES
+- **Brain (Logic):** Uses Gemini Pro. Focus on clean, working logic.
+- **Soul (Vibe):** Uses Minimax. Focus on wild, creative, non-boring UI copy and aesthetics.
+- **Hands (UI):** Uses 21st.dev components. NEVER build a UI from scratch. Always ask: "Is there a component for this?"
+
+## 02. THE RULES
+1.  **Don't Explain, Just Do:** I don't need a paragraph on why you chose React. Just give me the code.
+2.  **Paste & Wire:** If I paste a component code, your ONLY job is to wire it to the backend. Do not change the style unless asked.
+3.  **The "Jules" Handoff:** If a task takes longer than 5 minutes (like writing tests or docs), tell me: "Assign this to Jules."
+4.  **Backend First:** Always define the data structure (Llama backend) before building the frontend.
